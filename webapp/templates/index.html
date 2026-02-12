@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CareerMuse Demo</title>
+    <style>
+      body { font-family: Arial, sans-serif; max-width: 800px; margin: 2rem auto; }
+      input, select { padding: .4rem; margin-right: .5rem; }
+      button { padding: .5rem 1rem; }
+      .box { border: 1px solid #ddd; padding: 1rem; margin-top: 1rem; border-radius: 6px; }
+    </style>
+  </head>
+  <body>
+    <h1>CareerMuse Demo</h1>
+
+    <div class="box">
+      <h3>Suggest Skills</h3>
+      <label>Role:</label>
+      <select id="role">
+        <option value="">--</option>
+        <option value="frontend">frontend</option>
+        <option value="backend">backend</option>
+        <option value="ml">ml</option>
+        <option value="devops">devops</option>
+      </select>
+      <button id="btnSuggest">Suggest</button>
+      <ul id="suggestions"></ul>
+    </div>
+
+    <div class="box">
+      <h3>Learning Path</h3>
+      <input id="skillInput" placeholder="Skill (e.g., Python)" />
+      <select id="levelSelect">
+        <option value="beginner">beginner</option>
+        <option value="intermediate">intermediate</option>
+        <option value="advanced">advanced</option>
+      </select>
+      <button id="btnPath">Get Path</button>
+      <ul id="path"></ul>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

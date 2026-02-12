@@ -1,0 +1,8 @@
+# Developer/test dependencies
+
+pytest
+Flask
+playwright
+pytest-playwright
+
+
